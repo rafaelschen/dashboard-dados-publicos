@@ -1,0 +1,6 @@
+# Banco gerado pelo rodar_consultas.py
+dados/filmes.db
+
+# Arquivos temporários do Python e do VS Code
+__pycache__/
+.vscode/

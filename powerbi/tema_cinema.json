@@ -1,0 +1,45 @@
+{
+  "name": "Cinema Escuro",
+  "dataColors": ["#E5B53B", "#5FA8D3", "#D9695F", "#7FB685", "#B08BC9", "#E08E45", "#8FA3AD", "#F2D98B"],
+  "background": "#1E1E22",
+  "backgroundLight": "#2C2C32",
+  "backgroundNeutral": "#3A3A42",
+  "foreground": "#F5F5F5",
+  "foregroundNeutralSecondary": "#C4C4CC",
+  "foregroundNeutralTertiary": "#8A8A94",
+  "tableAccent": "#E5B53B",
+  "textClasses": {
+    "title": { "fontFace": "Segoe UI Semibold", "fontSize": 14, "color": "#F5F5F5" },
+    "label": { "fontFace": "Segoe UI", "fontSize": 11, "color": "#C4C4CC" },
+    "callout": { "fontFace": "Segoe UI Semibold", "color": "#E5B53B" }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [{ "show": true, "color": { "solid": { "color": "#1E1E22" } }, "transparency": 0 }],
+        "title": [{ "fontColor": { "solid": { "color": "#F5F5F5" } } }],
+        "categoryAxis": [{ "labelColor": { "solid": { "color": "#C4C4CC" } } }],
+        "valueAxis": [{ "labelColor": { "solid": { "color": "#C4C4CC" } }, "gridlineColor": { "solid": { "color": "#3A3A42" } } }],
+        "labels": [{ "color": { "solid": { "color": "#F5F5F5" } } }]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [{ "color": { "solid": { "color": "#121214" } }, "transparency": 0 }],
+        "outspace": [{ "color": { "solid": { "color": "#121214" } }, "transparency": 0 }]
+      }
+    },
+    "textbox": {
+      "*": {
+        "background": [{ "show": false }]
+      }
+    },
+    "slicer": {
+      "*": {
+        "header": [{ "fontColor": { "solid": { "color": "#F5F5F5" } }, "textSize": 12 }],
+        "items": [{ "fontColor": { "solid": { "color": "#F5F5F5" } }, "background": { "solid": { "color": "#2C2C32" } }, "textSize": 12 }],
+        "slider": [{ "color": { "solid": { "color": "#E5B53B" } } }]
+      }
+    }
+  }
+}
